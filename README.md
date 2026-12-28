@@ -118,6 +118,4 @@ Duas dimensões auxiliares (`dim_paises`, `dim_categorias`) enriquecem a anális
 - **SQL / BigQuery (GoogleSQL)** — construção da ABT e todas as análises. `sql/queries_analiticas.sql` traz notas de portabilidade para PostgreSQL, MySQL, SQLite e SQL Server.
 - **Markdown + PDF** — relatório versionado ao lado do código, garantindo reprodutibilidade.
 - **PowerPoint** — apresentação executiva dos insights.
-
-x`](orientacao_e_gabarito/orientacoes_do_case.docx)
 - **Apresentação executiva** → [`apresentacao/insights_fraude.pptx`](apresentacao/insights_fraude.pptx)
