@@ -1,0 +1,11 @@
+sigla_pais,nome_pais,regiao,moeda_local,locale,ativo
+BR,Brasil,América do Sul,BRL,pt-BR,1
+AR,Argentina,América do Sul,ARS,es-AR,1
+UY,Uruguai,América do Sul,UYU,es-UY,1
+US,Estados Unidos,América do Norte,USD,en-US,1
+GB,Reino Unido,Europa,GBP,en-GB,1
+SE,Suécia,Europa,SEK,sv-SE,1
+FR,França,Europa,EUR,fr-FR,1
+MX,México,América do Norte,MXN,es-MX,1
+RU,Rússia,Europa,RUB,ru-RU,1
+CL,Chile,América do Sul,CLP,es-CL,1

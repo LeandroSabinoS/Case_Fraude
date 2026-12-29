@@ -1,0 +1,11 @@
+id_categoria,departamento,nivel_risco_categoria,requer_doc_adicional,ativo
+cat_8d714cd,Moda,baixo,0,1
+cat_64b574b,Alimentos,médio,0,1
+cat_e9110c5,Brinquedos,médio,0,1
+cat_d06e653,Brinquedos,baixo,0,1
+cat_6c4cfdc,Casa & Jardim,alto,1,1
+cat_9d78e2e,Casa & Jardim,alto,1,1
+cat_5d6059e,Moda,alto,1,1
+cat_e686ce3,Esportes,médio,0,1
+cat_bfe5d9b,Automotivo,alto,1,1
+cat_5d79fb9,Alimentos,baixo,0,1
