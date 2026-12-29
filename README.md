@@ -74,6 +74,13 @@ projeto-sql-fraude/
 │   └── relatorio_fraude.pdf           ← mesmo relatório em PDF
 ├── apresentacao/
 │   └── insights_fraude.pptx           ← deck executivo com os achados
+├── base_dados_amostra/
+│   ├── dim_categorias.csv            ← Amostra: dimensão de categorias
+│   └── dim_paises.csv                ← Amostra: dimensao de paises
+│   └── scores_comportamentais.csv    ← Amostra: scores comportamentais
+│   └── scores_financeiros.csv        ← Amostra: scores financeiros
+│   └── scores_modelo.csv             ← Amostra: scores do modelo
+│   └── transacoes.csv                ← Amostra: transacoes registradas
 └── assets/                             ← gráficos usados no relatório
     ├── ticket.png · faixa.png · decis.png · captura.png · pais.png
 ```
